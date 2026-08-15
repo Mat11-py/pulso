@@ -1,0 +1,86 @@
+:root {
+  --navy: #0b2a4a;
+  --navy-soft: #163a5f;
+  --blue: #1e6bb8;
+  --teal: #1a9b8e;
+  --teal-deep: #0e7a70;
+  --green: #7cb342;
+  --green-soft: #c8e6a0;
+  --lime: #b7e05c;
+  --bg: #eef4f2;
+  --bg-warm: #f7faf8;
+  --surface: #ffffff;
+  --surface-2: #f3f8f6;
+  --text: #0b2a4a;
+  --muted: #4d6270;
+  --line: #d5e2dc;
+  --danger: #b42318;
+  --warning: #b54708;
+  --ok: #027a48;
+  --shadow: 0 10px 30px rgba(11, 42, 74, 0.08);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --touch: 44px;
+  --nav-h: 72px;
+  --header-h: 60px;
+  --font: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --max: 430px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font);
+  background: #d7e4df;
+  color: var(--text);
+  line-height: 1.45;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+a {
+  color: var(--teal-deep);
+}
+
+:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+}
+
+.skip-link:focus {
+  left: 8px;
+  top: 8px;
+  z-index: 50;
+  background: var(--navy);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
